@@ -4,8 +4,10 @@ Complex floating-point numbers for Lean 4, in two precisions: `ComplexFloat`, a 
 `Float`s with the semantics of C's `double complex` under Annex G of the C standard, and
 `ComplexFloat32`, a pair of `Float32`s with the semantics of C's `float complex`. This is a
 Batteries cell: it builds against
-[Batteries](https://github.com/leanprover-community/batteries) `main` (and `nightly-testing` on
-the `nightly-testing` branch), and can be imported together with it.
+[Batteries](https://github.com/leanprover-community/batteries) `main` (and, on the
+`nightly-testing` branch, the copy of Batteries in
+[leanprover/downstream-lean4](https://github.com/leanprover/downstream-lean4)), and can be imported
+together with it.
 
 ```toml
 [[require]]
