@@ -13,8 +13,8 @@ public import Batteries.Data.Float.Bits
 
 Functions on `Float` that the complex functions need and that Lean core does not provide.
 They are written in terms of core operations that have a logical model (`Float.Model`):
-bit casts, `+`, `-`, `*`, `/`, `fma` and `sqrt`. The exceptions are `mulExpLarge` and `log1p`,
-which call `exp` and `log`.
+bit casts, `+`, `-`, `*`, `/`, `fma` and `sqrt`. The exception is `mulExpLarge`,
+which calls `exp`.
 
 ## References
 
@@ -27,8 +27,6 @@ which call `exp` and `log`.
   `lib/msun/src/s_ctanh.c`.
 * [Knuth1997] D. E. Knuth, *The Art of Computer Programming, Volume 2: Seminumerical
   Algorithms*, 3rd ed., Addison-Wesley, 1997.
-* [Goldberg1991] D. Goldberg, *What Every Computer Scientist Should Know About
-  Floating-Point Arithmetic*, ACM Computing Surveys 23 (1991), no. 1, 5–48, Theorem 4.
 -/
 
 namespace Float
@@ -154,13 +152,5 @@ public def mulExpLarge (c x : Float) (k : Int := 0) : Float :=
   match m.exponent?, c.exponent? with
   | some e, some e' => ldexp (ldexp c (-e') * ldexp m (-e)) (e + e' + k + 1799)
   | _, _ => c * m
-
-/-- `log (1 + x)`, accurate also when `x` is small, by the method of [Goldberg1991, Theorem 4]
-(due to Kahan): `log (1 + x) = x * log u / (u - 1)` with `u = 1 + x` rounded. -/
-@[expose] public def log1p (x : Float) : Float :=
-  -- The rounding error of `1 + x` cancels out in `x / (u - 1)`.
-  let u := 1 + x
-  if u == 1 || x.isInf then x
-  else log u * (x / (u - 1))
 
 end Float
