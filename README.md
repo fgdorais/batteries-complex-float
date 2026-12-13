@@ -27,8 +27,11 @@ constants:
 - `exp`, `log`, `sqrt`, `pow` (also as `^` with complex, real and `Nat` exponents).
 - `sin`, `cos`, `tan`, `sinh`, `cosh`, `tanh` and their inverses `asin`, `acos`, `atan`,
   `asinh`, `acosh`, `atanh`.
-- Scalar helpers on `Float` and `Float32` that core lacks: `exponent?`, `ldexp`, `mulErr` (the
-  exact rounding error of a product, by `fma`), `hypot`, `log1p`.
+- Scalar helpers on `Float` and `Float32` that neither core nor Batteries provides:
+  `sqSumSubOne` (`a² + b² - 1` without cancellation), `mulExpLarge` (`c * exp x` past the
+  overflow of `exp x`), `asinhLdexp` and `log1p`. Scaling (`twoPow`, `exponent?`, `ldexp`),
+  `mulErr`, `twoSum` and `hypot` come from Batteries (`Batteries.Data.Float.Scale`,
+  `ErrorFree` and `Elementary`).
 
 ## Layout
 
@@ -153,8 +156,9 @@ opaque. The arithmetic in this library, including `ldexp`, `exponent?`, `hypot`,
 written with modeled operations only and is exposed, so it can be reasoned about. The other
 functions are not exposed.
 
-- The cell imports three Batteries modules: `Batteries.Data.Float.Basic` (for `Float.pi`),
-  `Batteries.Data.Float.Bits` (for `signBit` and `copySign`) and
+- The cell imports these Batteries modules: `Batteries.Data.Float.Basic` (for `Float.pi`),
+  `Batteries.Data.Float.Bits` (for `signBit` and `copySign`), `Batteries.Data.Float.Scale`,
+  `ErrorFree` and `Elementary` (for `ldexp`, `exponent?`, `mulErr`, `twoSum` and `hypot`) and
   `Batteries.Data.Float.Lemmas.Arithmetic`, which proves `neg_neg`, `neg_mul`, `mul_neg`,
   `neg_div`, `div_neg`, `mul_comm`, `add_comm` and `fma_comm` through the model.
 - `Lemmas.Basic` proves `ext`, `conj_conj`, `neg_neg`, `conj_neg` and `mul_comm`, for each
