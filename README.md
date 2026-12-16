@@ -176,7 +176,21 @@ and `*`.
 The `native` directory holds a separate package, `batteries-complex-float-native`, with bindings
 to the C library's `<complex.h>` (`ComplexFloat.Native.exp`, `ComplexFloat32.Native.exp` and
 so on). It needs a system C
-compiler with `<complex.h>`, since the compiler bundled with Lean has none. Its `compare`
+compiler with `<complex.h>`, since the compiler bundled with Lean has none (the system `cc` is
+used). To use the bindings in another project, require the package from the `native`
+subdirectory:
+
+```toml
+[[require]]
+name = "batteries-complex-float-native"
+git = "https://github.com/fgdorais/batteries-complex-float"
+rev = "main"
+subDir = "native"
+```
+
+The bindings run in compiled executables; `#eval` cannot call them.
+
+Its `compare`
 executable checks the pure Lean functions against the C library on a grid of special inputs
 (signed zeros, infinities, NaN, tiny and huge numbers) and on random inputs. It reports many
 multiplication and division mismatches on extreme inputs. These come from the C library's less
