@@ -228,13 +228,11 @@ ComplexFloat32.sub
 ComplexFloat32.tan	5825091411963967553
 ComplexFloat32.tanh	5825091411963967553
 Float.asinhLdexp	2604467417670596825
-Float.log1p
 Float.mulErr_comm	16200173338190192934
 Float.mulExpLarge	13041673274009511948
 Float.same
 Float.sqSumSubOne
 Float32.asinhLdexp	11072519548601451562
-Float32.log1p
 Float32.mulErr_comm	14891376132219501376
 Float32.mulExpLarge	7746493089741098276
 Float32.same
