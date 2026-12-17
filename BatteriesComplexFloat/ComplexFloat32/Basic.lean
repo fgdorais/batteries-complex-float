@@ -256,8 +256,8 @@ public instance : HDiv Float32 ComplexFloat32 ComplexFloat32 :=
 /-! ## Absolute value and argument -/
 
 /-- The absolute value (modulus), without undue overflow or underflow (C's `cabs`, via
-`Float32.hypot`). -/
-@[expose, inline] public def abs (z : ComplexFloat32) : Float32 := Float32.hypot z.re z.im
+`ComplexFloat32.hypot`). -/
+@[expose, inline] public def abs (z : ComplexFloat32) : Float32 := hypot z.re z.im
 
 /-- The squared absolute value `re * re + im * im`, which can overflow. -/
 @[expose, inline] public def normSq (z : ComplexFloat32) : Float32 := z.re * z.re + z.im * z.im

@@ -66,12 +66,12 @@ public protected def log (z : ComplexFloat) : ComplexFloat :=
         0.5 * Float.log1p (Float.sqSumSubOne a b)
       else if a < Float.twoPow (-500) then
         -- Scale up so that `hypot a b` is not subnormal.
-        Float.log (Float.hypot (a * Float.twoPow 600) (b * Float.twoPow 600))
+        Float.log (hypot (a * Float.twoPow 600) (b * Float.twoPow 600))
           - 415.88830833596717
       else if a > Float.twoPow 1020 then
         -- Scale down so that `hypot a b` does not overflow.
-        Float.log (Float.hypot (a * 0.25) (b * 0.25)) + 1.3862943611198906
-      else Float.log (Float.hypot a b)
+        Float.log (hypot (a * 0.25) (b * 0.25)) + 1.3862943611198906
+      else Float.log (hypot a b)
   ⟨re, Float.atan2 y x⟩
 
 /--
@@ -99,7 +99,7 @@ public protected def sqrt (z : ComplexFloat) : ComplexFloat :=
       else if ax < Float.twoPow (-1020) && ay < Float.twoPow (-1020) then
         (Float.twoPow (-54), x * Float.twoPow 108, y * Float.twoPow 108)
       else (1, x, y)
-    let t := Float.sqrt ((x.abs + Float.hypot x y) * 0.5)
+    let t := Float.sqrt ((x.abs + hypot x y) * 0.5)
     if x ≥ 0 then ⟨t * s, y / (2 * t) * s⟩
     else ⟨y.abs / (2 * t) * s, Float.copySign (t * s) y⟩
 

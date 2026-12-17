@@ -245,8 +245,8 @@ public instance : HDiv Float ComplexFloat ComplexFloat := ⟨fun x z => ComplexF
 /-! ## Absolute value and argument -/
 
 /-- The absolute value (modulus), without undue overflow or underflow (C's `cabs`, via
-`Float.hypot`). -/
-@[expose, inline] public def abs (z : ComplexFloat) : Float := Float.hypot z.re z.im
+`ComplexFloat.hypot`). -/
+@[expose, inline] public def abs (z : ComplexFloat) : Float := hypot z.re z.im
 
 /-- The squared absolute value `re * re + im * im`, which can overflow. -/
 @[expose, inline] public def normSq (z : ComplexFloat) : Float := z.re * z.re + z.im * z.im

@@ -65,12 +65,12 @@ public protected def log (z : ComplexFloat32) : ComplexFloat32 :=
         0.5 * Float32.log1p (Float32.sqSumSubOne a b)
       else if a < Float32.twoPow (-50) then
         -- Scale up so that `hypot a b` is not subnormal.
-        Float32.log (Float32.hypot (a * Float32.twoPow 90) (b * Float32.twoPow 90))
+        Float32.log (hypot (a * Float32.twoPow 90) (b * Float32.twoPow 90))
           - 62.383246250395075
       else if a > Float32.twoPow 124 then
         -- Scale down so that `hypot a b` does not overflow.
-        Float32.log (Float32.hypot (a * 0.25) (b * 0.25)) + 1.3862943611198906
-      else Float32.log (Float32.hypot a b)
+        Float32.log (hypot (a * 0.25) (b * 0.25)) + 1.3862943611198906
+      else Float32.log (hypot a b)
   ⟨re, Float32.atan2 y x⟩
 
 /--
@@ -98,7 +98,7 @@ public protected def sqrt (z : ComplexFloat32) : ComplexFloat32 :=
       else if ax < Float32.twoPow (-124) && ay < Float32.twoPow (-124) then
         (Float32.twoPow (-24), x * Float32.twoPow 48, y * Float32.twoPow 48)
       else (1, x, y)
-    let t := Float32.sqrt ((x.abs + Float32.hypot x y) * 0.5)
+    let t := Float32.sqrt ((x.abs + hypot x y) * 0.5)
     if x ≥ 0 then ⟨t * s, y / (2 * t) * s⟩
     else ⟨y.abs / (2 * t) * s, Float32.copySign (t * s) y⟩
 
