@@ -21,8 +21,6 @@ others call `exp`, `log` or `asinh`. Scaling (`twoPow`, `exponent?`, `ldexp`), `
 
 * [FreeBSD] FreeBSD msun library: `lib/msun/src/k_exp.c` (`__ldexp_cexp`) and
   `lib/msun/src/s_ctanh.c`.
-* [Goldberg1991] D. Goldberg, *What Every Computer Scientist Should Know About
-  Floating-Point Arithmetic*, ACM Computing Surveys 23 (1991), no. 1, 5–48, Theorem 4.
 -/
 
 namespace Float
@@ -59,13 +57,5 @@ public def mulExpLarge (c x : Float) (k : Int := 0) : Float :=
   match m.exponent?, c.exponent? with
   | some e, some e' => ldexp (ldexp c (-e') * ldexp m (-e)) (e + e' + k + 1799)
   | _, _ => c * m
-
-/-- `log (1 + x)`, accurate also when `x` is small, by the method of [Goldberg1991, Theorem 4]
-(due to Kahan): `log (1 + x) = x * log u / (u - 1)` with `u = 1 + x` rounded. -/
-@[expose] public def log1p (x : Float) : Float :=
-  -- The rounding error of `1 + x` cancels out in `x / (u - 1)`.
-  let u := 1 + x
-  if u == 1 || x.isInf then x
-  else log u * (x / (u - 1))
 
 end Float

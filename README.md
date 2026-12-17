@@ -29,7 +29,7 @@ constants:
   `asinh`, `acosh`, `atanh`.
 - Scalar helpers on `Float` and `Float32` that neither core nor Batteries provides:
   `sqSumSubOne` (`a² + b² - 1` without cancellation), `mulExpLarge` (`c * exp x` past the
-  overflow of `exp x`), `asinhLdexp` and `log1p`. Scaling (`twoPow`, `exponent?`, `ldexp`),
+  overflow of `exp x`) and `asinhLdexp`. Scaling (`twoPow`, `exponent?`, `ldexp`),
   `mulErr`, `twoSum` and `hypot` come from Batteries (`Batteries.Data.Float.Scale`,
   `ErrorFree` and `Elementary`).
 
