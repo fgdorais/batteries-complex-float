@@ -40,6 +40,8 @@ ComplexFloat.exists_conj_mul_ne	10584957033442083756
 ComplexFloat.exp	18330788997323327315
 ComplexFloat.ext	6828171593722984155
 ComplexFloat.ext_iff	5025544761340917368
+ComplexFloat.hypot
+ComplexFloat.hypotCore
 ComplexFloat.im
 ComplexFloat.im_conj	14090749643976703906
 ComplexFloat.im_neg	6956155535006595966
@@ -159,6 +161,8 @@ ComplexFloat32.exists_conj_mul_ne	16104991000399973833
 ComplexFloat32.exp	5825091411963967553
 ComplexFloat32.ext	193542887736314145
 ComplexFloat32.ext_iff	14263512567736770494
+ComplexFloat32.hypot
+ComplexFloat32.hypotCore
 ComplexFloat32.im
 ComplexFloat32.im_conj	3370820881178110021
 ComplexFloat32.im_neg	11568078420090345656

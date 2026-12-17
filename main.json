@@ -2,9 +2,9 @@
  "schema": 1,
  "repo": "fgdorais/batteries-complex-float",
  "branch": "main",
- "sha": "f478ef6398ed43c654d042b3bf95c7ca24529047",
- "run": "https://github.com/fgdorais/batteries-complex-float/actions/runs/50039594611",
- "time": "2026-12-17T11:13:59+00:00",
+ "sha": "349d63a62a90eb335b8d78759020e0d6468731ab",
+ "run": "https://github.com/fgdorais/batteries-complex-float/actions/runs/50056354921",
+ "time": "2026-12-17T12:48:36+00:00",
  "toolchain": "leanprover/lean4:v4.38.0-rc1",
  "packages": [
   {
@@ -40,8 +40,8 @@
   "BatteriesComplexFloatTest.ComplexFloat32.SpecialValues"
  ],
  "declarations": {
-  "count": 351,
-  "sha256": "0623c6034fea6cf21fc6ccadbe0a949310fbf2b432c905e26e6f18f44cd72b95",
+  "count": 355,
+  "sha256": "3af8ad45337ca712cc6b82ca3cd7f04048914237c25c1b489d0e579b1b57de9c",
   "file": "main.decls.txt"
  }
 }
