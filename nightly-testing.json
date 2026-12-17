@@ -2,9 +2,9 @@
  "schema": 1,
  "repo": "fgdorais/batteries-complex-float",
  "branch": "nightly-testing",
- "sha": "2546b4647c3095600bca5be3bca1759745d0e0e6",
- "run": "https://github.com/fgdorais/batteries-complex-float/actions/runs/50039747584",
- "time": "2026-12-17T11:14:43+00:00",
+ "sha": "c798a272b41c87d9373c6e49bd81fdd7e508b826",
+ "run": "https://github.com/fgdorais/batteries-complex-float/actions/runs/50056487220",
+ "time": "2026-12-17T12:49:24+00:00",
  "toolchain": "leanprover/lean4:nightly-2026-12-16",
  "packages": [
   {
@@ -40,8 +40,8 @@
   "BatteriesComplexFloatTest.ComplexFloat32.SpecialValues"
  ],
  "declarations": {
-  "count": 351,
-  "sha256": "0623c6034fea6cf21fc6ccadbe0a949310fbf2b432c905e26e6f18f44cd72b95",
+  "count": 355,
+  "sha256": "3af8ad45337ca712cc6b82ca3cd7f04048914237c25c1b489d0e579b1b57de9c",
   "file": "nightly-testing.decls.txt"
  }
 }
