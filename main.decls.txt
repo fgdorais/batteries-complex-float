@@ -1,0 +1,251 @@
+ComplexFloat
+ComplexFloat.Accuracy.err
+ComplexFloat.Accuracy.exactDiv
+ComplexFloat.Accuracy.exactMul
+ComplexFloat.Accuracy.inputs
+ComplexFloat.Accuracy.maxErr
+ComplexFloat.Accuracy.next
+ComplexFloat.Accuracy.randomFloat
+ComplexFloat.Accuracy.randomPairs
+ComplexFloat.I
+ComplexFloat.abs
+ComplexFloat.abs_huge	6854156167048417445
+ComplexFloat.abs_inf_nan	17158026502870792533
+ComplexFloat.abs_tiny	2664164094069435604
+ComplexFloat.acos	18330788997323327315
+ComplexFloat.acosh	18330788997323327315
+ComplexFloat.add
+ComplexFloat.arg
+ComplexFloat.asin	18330788997323327315
+ComplexFloat.asinh	18330788997323327315
+ComplexFloat.atan	18330788997323327315
+ComplexFloat.atanh	18330788997323327315
+ComplexFloat.casesOn
+ComplexFloat.conj
+ComplexFloat.conj_conj	15993165545956332492
+ComplexFloat.conj_neg	5293517358855026102
+ComplexFloat.cos	18330788997323327315
+ComplexFloat.cosh	18330788997323327315
+ComplexFloat.ctorIdx
+ComplexFloat.div
+ComplexFloat.divScaled
+ComplexFloat.div_cancel_im	4494720351193229285
+ComplexFloat.div_inf_nan	4276325251975573730
+ComplexFloat.div_real	4435145269735325471
+ComplexFloat.div_self_huge	4465002813967803158
+ComplexFloat.div_self_tiny	4472127481470718224
+ComplexFloat.div_zero_isInf	2129052165146200787
+ComplexFloat.dotFma
+ComplexFloat.exists_conj_mul_ne	10584957033442083756
+ComplexFloat.exp	18330788997323327315
+ComplexFloat.ext	6828171593722984155
+ComplexFloat.ext_iff	5025544761340917368
+ComplexFloat.im
+ComplexFloat.im_conj	14090749643976703906
+ComplexFloat.im_neg	6956155535006595966
+ComplexFloat.inf_mul_nan_one	17822688730913627146
+ComplexFloat.inf_nan_div_isInf	15659933968014892329
+ComplexFloat.inf_nan_mul_two	3953397044370544855
+ComplexFloat.instAdd
+ComplexFloat.instBEq
+ComplexFloat.instDecidableEq
+ComplexFloat.instDiv
+ComplexFloat.instHAddFloat
+ComplexFloat.instHAddFloat_1
+ComplexFloat.instHDivFloat
+ComplexFloat.instHDivFloat_1
+ComplexFloat.instHMulFloat
+ComplexFloat.instHMulFloat_1
+ComplexFloat.instHPow
+ComplexFloat.instHPowFloat
+ComplexFloat.instHPowNat
+ComplexFloat.instHSubFloat
+ComplexFloat.instHSubFloat_1
+ComplexFloat.instMul
+ComplexFloat.instNeg
+ComplexFloat.instOfNat
+ComplexFloat.instOfScientific
+ComplexFloat.instSub
+ComplexFloat.instToString
+ComplexFloat.inv
+ComplexFloat.isFinite
+ComplexFloat.isInf
+ComplexFloat.isNaN
+ComplexFloat.log	18330788997323327315
+ComplexFloat.mk
+ComplexFloat.mk.inj	5276082870450014423
+ComplexFloat.mk.injEq	11510245033916908468
+ComplexFloat.mk.noConfusion
+ComplexFloat.mk.sizeOf_spec	14280176318217730842
+ComplexFloat.mul
+ComplexFloat.mul_cancel_re	14191106062686937247
+ComplexFloat.mul_comm	2265695111387323534
+ComplexFloat.mul_example	15162233965589947867
+ComplexFloat.mul_overflow_isInf	10452764260538485812
+ComplexFloat.near
+ComplexFloat.neg
+ComplexFloat.neg_neg	6891572601725346161
+ComplexFloat.noConfusion
+ComplexFloat.noConfusionType
+ComplexFloat.normSq
+ComplexFloat.npow	17624955226754880466
+ComplexFloat.ofImag
+ComplexFloat.ofReal
+ComplexFloat.polar
+ComplexFloat.pow	10860989979823054139
+ComplexFloat.proj
+ComplexFloat.proj_nan_neg_inf	8452185527635444932
+ComplexFloat.re
+ComplexFloat.re_conj	2800853522630622895
+ComplexFloat.re_neg	7400061298812521250
+ComplexFloat.rec
+ComplexFloat.recOn
+ComplexFloat.recoverInf
+ComplexFloat.same
+ComplexFloat.sin	18330788997323327315
+ComplexFloat.sinh	18330788997323327315
+ComplexFloat.sqrt	18330788997323327315
+ComplexFloat.sub
+ComplexFloat.tan	18330788997323327315
+ComplexFloat.tanh	18330788997323327315
+ComplexFloat32
+ComplexFloat32.Accuracy.err
+ComplexFloat32.Accuracy.exactDiv
+ComplexFloat32.Accuracy.exactMul
+ComplexFloat32.Accuracy.inputs
+ComplexFloat32.Accuracy.maxErr
+ComplexFloat32.Accuracy.next
+ComplexFloat32.Accuracy.randomFloat
+ComplexFloat32.Accuracy.randomPairs
+ComplexFloat32.Accuracy.roundRat
+ComplexFloat32.Accuracy.toRat?
+ComplexFloat32.Functions.hardInputs
+ComplexFloat32.Functions.inputs
+ComplexFloat32.Functions.maxErr
+ComplexFloat32.Functions.next
+ComplexFloat32.Functions.partErr
+ComplexFloat32.Functions.randomFloat
+ComplexFloat32.Functions.randomInputs
+ComplexFloat32.I
+ComplexFloat32.abs
+ComplexFloat32.abs_huge	16931734506531028205
+ComplexFloat32.abs_inf_nan	7750007271475272748
+ComplexFloat32.abs_tiny	8884004977521499489
+ComplexFloat32.acos	5825091411963967553
+ComplexFloat32.acosh	5825091411963967553
+ComplexFloat32.add
+ComplexFloat32.arg
+ComplexFloat32.asin	5825091411963967553
+ComplexFloat32.asinh	5825091411963967553
+ComplexFloat32.atan	5825091411963967553
+ComplexFloat32.atanh	5825091411963967553
+ComplexFloat32.casesOn
+ComplexFloat32.conj
+ComplexFloat32.conj_conj	6122609091505528418
+ComplexFloat32.conj_neg	10697107908127780007
+ComplexFloat32.cos	5825091411963967553
+ComplexFloat32.cosh	5825091411963967553
+ComplexFloat32.ctorIdx
+ComplexFloat32.div
+ComplexFloat32.divScaled
+ComplexFloat32.div_cancel_im	4794433716260878336
+ComplexFloat32.div_inf_nan	2958454033574236175
+ComplexFloat32.div_real	17649123210187328486
+ComplexFloat32.div_self_huge	8851431952838593605
+ComplexFloat32.div_self_tiny	7922765800402981781
+ComplexFloat32.div_zero_isInf	7792645240585803730
+ComplexFloat32.dotFma
+ComplexFloat32.exists_conj_mul_ne	16104991000399973833
+ComplexFloat32.exp	5825091411963967553
+ComplexFloat32.ext	193542887736314145
+ComplexFloat32.ext_iff	14263512567736770494
+ComplexFloat32.im
+ComplexFloat32.im_conj	3370820881178110021
+ComplexFloat32.im_neg	11568078420090345656
+ComplexFloat32.inf_mul_nan_one	7569225278709921426
+ComplexFloat32.inf_nan_div_isInf	6148640554073846039
+ComplexFloat32.inf_nan_mul_two	13061420306014683072
+ComplexFloat32.instAdd
+ComplexFloat32.instBEq
+ComplexFloat32.instDecidableEq
+ComplexFloat32.instDiv
+ComplexFloat32.instHAddFloat32
+ComplexFloat32.instHAddFloat32_1
+ComplexFloat32.instHDivFloat32
+ComplexFloat32.instHDivFloat32_1
+ComplexFloat32.instHMulFloat32
+ComplexFloat32.instHMulFloat32_1
+ComplexFloat32.instHPow
+ComplexFloat32.instHPowFloat32
+ComplexFloat32.instHPowNat
+ComplexFloat32.instHSubFloat32
+ComplexFloat32.instHSubFloat32_1
+ComplexFloat32.instMul
+ComplexFloat32.instNeg
+ComplexFloat32.instOfNat
+ComplexFloat32.instOfScientific
+ComplexFloat32.instSub
+ComplexFloat32.instToString
+ComplexFloat32.inv
+ComplexFloat32.isFinite
+ComplexFloat32.isInf
+ComplexFloat32.isNaN
+ComplexFloat32.log	5825091411963967553
+ComplexFloat32.mk
+ComplexFloat32.mk.inj	11157031723724575579
+ComplexFloat32.mk.injEq	8554412431870245360
+ComplexFloat32.mk.noConfusion
+ComplexFloat32.mk.sizeOf_spec	3450437588164087081
+ComplexFloat32.mul
+ComplexFloat32.mul_cancel_re	8799117029496844823
+ComplexFloat32.mul_comm	10650973770874062895
+ComplexFloat32.mul_example	3818734651356051012
+ComplexFloat32.mul_overflow_isInf	5898345550834740176
+ComplexFloat32.near
+ComplexFloat32.neg
+ComplexFloat32.neg_neg	13422106489731231252
+ComplexFloat32.noConfusion
+ComplexFloat32.noConfusionType
+ComplexFloat32.normSq
+ComplexFloat32.npow	8225547712366340732
+ComplexFloat32.ofImag
+ComplexFloat32.ofReal
+ComplexFloat32.polar
+ComplexFloat32.pow	14621549575300517288
+ComplexFloat32.proj
+ComplexFloat32.proj_nan_neg_inf	14930005845383080772
+ComplexFloat32.re
+ComplexFloat32.re_conj	13884223186163461302
+ComplexFloat32.re_neg	13604901825948640065
+ComplexFloat32.rec
+ComplexFloat32.recOn
+ComplexFloat32.recoverInf
+ComplexFloat32.same
+ComplexFloat32.sin	5825091411963967553
+ComplexFloat32.sinh	5825091411963967553
+ComplexFloat32.sqrt	5825091411963967553
+ComplexFloat32.sub
+ComplexFloat32.tan	5825091411963967553
+ComplexFloat32.tanh	5825091411963967553
+Float.asinhLdexp	2604467417670596825
+Float.log1p
+Float.mulErr_comm	16200173338190192934
+Float.mulExpLarge	13041673274009511948
+Float.same
+Float.sqSumSubOne
+Float32.asinhLdexp	11072519548601451562
+Float32.log1p
+Float32.mulErr_comm	14891376132219501376
+Float32.mulExpLarge	7746493089741098276
+Float32.same
+Float32.sqSumSubOne
+halfPi
+halfPi
+instInhabitedComplexFloat
+instInhabitedComplexFloat.default
+instInhabitedComplexFloat32
+instInhabitedComplexFloat32.default
+instReprComplexFloat
+instReprComplexFloat.repr	2030017993417674621
+instReprComplexFloat32
+instReprComplexFloat32.repr	13993517373509928969

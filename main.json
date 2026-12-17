@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "repo": "fgdorais/batteries-complex-float",
+ "branch": "main",
+ "sha": "8c26db3755490d72b5e6bd641419bb2741ff35cf",
+ "run": "https://github.com/fgdorais/batteries-complex-float/actions/runs/49954310693",
+ "time": "2026-12-17T01:52:34+00:00",
+ "toolchain": "leanprover/lean4:v4.37.0",
+ "packages": [
+  {
+   "name": "batteries",
+   "url": "https://github.com/leanprover-community/batteries",
+   "rev": "18769424d1fbdc9c879be31a1c59d2f3aa5622b1",
+   "inputRev": "main",
+   "subDir": null
+  }
+ ],
+ "modules": [
+  "BatteriesComplexFloat",
+  "BatteriesComplexFloat.ComplexFloat",
+  "BatteriesComplexFloat.ComplexFloat.Basic",
+  "BatteriesComplexFloat.ComplexFloat.Exp",
+  "BatteriesComplexFloat.ComplexFloat.Inverse",
+  "BatteriesComplexFloat.ComplexFloat.Lemmas.Basic",
+  "BatteriesComplexFloat.ComplexFloat.Lemmas.SpecialValues",
+  "BatteriesComplexFloat.ComplexFloat.Scalar",
+  "BatteriesComplexFloat.ComplexFloat.Trig",
+  "BatteriesComplexFloat.ComplexFloat32",
+  "BatteriesComplexFloat.ComplexFloat32.Basic",
+  "BatteriesComplexFloat.ComplexFloat32.Exp",
+  "BatteriesComplexFloat.ComplexFloat32.Inverse",
+  "BatteriesComplexFloat.ComplexFloat32.Lemmas.Basic",
+  "BatteriesComplexFloat.ComplexFloat32.Lemmas.SpecialValues",
+  "BatteriesComplexFloat.ComplexFloat32.Scalar",
+  "BatteriesComplexFloat.ComplexFloat32.Trig",
+  "BatteriesComplexFloatTest.ComplexFloat.Accuracy",
+  "BatteriesComplexFloatTest.ComplexFloat.SpecialValues",
+  "BatteriesComplexFloatTest.ComplexFloat32.Accuracy",
+  "BatteriesComplexFloatTest.ComplexFloat32.Functions",
+  "BatteriesComplexFloatTest.ComplexFloat32.SpecialValues"
+ ],
+ "declarations": {
+  "count": 353,
+  "sha256": "dbbd5eb3d5c8b9d69a722bc4e50bfa258c37fba90338cf4e2ff6e082f9044e7e",
+  "file": "main.decls.txt"
+ }
+}
