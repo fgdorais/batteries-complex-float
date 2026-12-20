@@ -29,16 +29,19 @@ constants:
   `asinh`, `acosh`, `atanh`.
 - Scalar helpers on `Float` and `Float32` that neither core nor Batteries provides:
   `sqSumSubOne` (`a² + b² - 1` without cancellation), `mulExpLarge` (`c * exp x` past the
-  overflow of `exp x`) and `asinhLdexp`. Scaling (`twoPow`, `exponent?`, `ldexp`),
-  `mulErr`, `twoSum` and `hypot` come from Batteries (`Batteries.Data.Float.Scale`,
-  `ErrorFree` and `Elementary`).
+  overflow of `exp x`) and `asinhLdexp`.
+- `ComplexFloat.hypot` and `ComplexFloat32.hypot`, a `hypot` on the real type with a logical
+  model, which `abs`, `log` and `sqrt` use. Core's `Float.hypot` and `Float32.hypot` call the C
+  library, so they cannot be evaluated in the kernel.
+- Scaling (`twoPow`, `exponent?`, `ldexp`), `mulErr` and `twoSum` come from Batteries
+  (`Batteries.Data.Float.Scale` and `ErrorFree`), and `log1p` from core.
 
 ## Layout
 
 `BatteriesComplexFloat.ComplexFloat` and `BatteriesComplexFloat.ComplexFloat32` import
 everything for one type, and the root `BatteriesComplexFloat` imports both. Each has the same
-modules: `Scalar` (helpers on the real type), `Basic` (the type and its arithmetic), `Exp`,
-`Trig`, `Inverse`, `Lemmas.Basic` and `Lemmas.SpecialValues`.
+modules: `Scalar` (helpers on the real type and `hypot`), `Basic` (the type and its
+arithmetic), `Exp`, `Trig`, `Inverse`, `Lemmas.Basic` and `Lemmas.SpecialValues`.
 The tests in `BatteriesComplexFloatTest`, the C bindings in `native/BatteriesComplexFloatNative`
 and the comparison tools in `native/Compare` are split the same way.
 
@@ -152,17 +155,17 @@ Each module lists its references, and each docstring cites the ones its algorith
 
 Core arithmetic on `Float` and `Float32` (`+`, `-`, `*`, `/`, `sqrt`, `fma`, bit casts, comparisons)
 has logical models, `Float.Model` and `Float32.Model`, while the transcendental functions are
-opaque. The arithmetic in this library, including `ldexp`, `exponent?`, `hypot`, `*` and `/`, is
-written with modeled operations only and is exposed, so it can be reasoned about. The other
-functions are not exposed.
+opaque. The arithmetic in this library, including `hypot`, `abs`, `*` and `/`, is written with
+modeled operations only and is exposed, so it can be reasoned about. So are the Batteries helpers
+it uses (`ldexp`, `exponent?`, `mulErr`, `twoSum`). The other functions are not exposed.
 
 - The cell imports these Batteries modules: `Batteries.Data.Float.Basic` (for `Float.pi`),
-  `Batteries.Data.Float.Bits` (for `signBit` and `copySign`), `Batteries.Data.Float.Scale`,
-  `ErrorFree` and `Elementary` (for `ldexp`, `exponent?`, `mulErr`, `twoSum` and `hypot`) and
+  `Batteries.Data.Float.Scale` (for `twoPow`, `exponent?` and `ldexp`, and through it `signBit`
+  and `copySign`), `Batteries.Data.Float.ErrorFree` (for `mulErr` and `twoSum`) and
   `Batteries.Data.Float.Lemmas.Arithmetic`, which proves `neg_neg`, `neg_mul`, `mul_neg`,
   `neg_div`, `div_neg`, `mul_comm`, `add_comm` and `fma_comm` through the model.
-- `Lemmas.Basic` proves `ext`, `conj_conj`, `neg_neg`, `conj_neg` and `mul_comm`, for each
-  type.
+- `Lemmas.Basic` proves `ext`, the `simp` lemmas for the parts of `conj` and `-`, `conj_conj`,
+  `neg_neg`, `conj_neg` and `mul_comm`, for each type, and `mulErr_comm` for each real type.
 - `Lemmas.SpecialValues` proves Annex G special values of `*`, `/`, `abs` and `proj` by
   evaluating the model in the kernel (`decide +kernel`), and that `conj (z * w) = conj z *
   conj w` fails on a sign of zero, for each type.
@@ -217,4 +220,8 @@ checks each `ComplexFloat32` function against the `ComplexFloat` one.
 This repository was created from the
 [Batteries cell template](https://github.com/leanprover-community/batteries-cell-template); see
 there for how the `main` and `nightly-testing` branches and the workflows keep the cell in step
-with Batteries.
+with Batteries. In short: the toolchain update workflows open pull requests that CI merges once
+they build, and never move the toolchain down; after each successful build, the CD Pipeline
+publishes the cell's public declarations to the `cell-info` branch for the
+[cell monitor](https://github.com/fgdorais/batteries-cell-monitor), which checks that the cells
+are up to date and can be imported together.

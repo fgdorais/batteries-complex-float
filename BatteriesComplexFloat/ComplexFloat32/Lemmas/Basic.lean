@@ -10,6 +10,13 @@ public import Batteries.Data.Float.Lemmas.Arithmetic
 
 /-!
 # Lemmas about `ComplexFloat32` arithmetic
+
+The arithmetic of `ComplexFloat32` is exposed and written with operations of `Float32` that have a
+logical model, so it can be reasoned about through the lemmas of
+`Batteries.Data.Float.Lemmas.Arithmetic`. Only identities that hold in IEEE arithmetic, signs of
+zeros included, are stated: `conj_conj`, `neg_neg`, `conj_neg` and `mul_comm`. Others fail, for
+instance `-(z + w) = -z + -w` (`x + -x` is `+0`) and `conj (z * w) = conj z * conj w` (see
+`exists_conj_mul_ne` in `Lemmas.SpecialValues`).
 -/
 
 namespace ComplexFloat32
