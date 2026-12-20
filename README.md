@@ -31,8 +31,8 @@ constants:
   `sqSumSubOne` (`a² + b² - 1` without cancellation), `mulExpLarge` (`c * exp x` past the
   overflow of `exp x`) and `asinhLdexp`.
 - `ComplexFloat.hypot` and `ComplexFloat32.hypot`, a `hypot` on the real type with a logical
-  model, which `abs`, `log` and `sqrt` use. Core's `Float.hypot` and `Float32.hypot` call the C
-  library, so they cannot be evaluated in the kernel.
+  model, which `abs`, `log` and `sqrt` use. Core's `Float.hypot` and `Float32.hypot` (from Lean
+  v4.39) call the C library, so they cannot be evaluated in the kernel.
 - Scaling (`twoPow`, `exponent?`, `ldexp`), `mulErr` and `twoSum` come from Batteries
   (`Batteries.Data.Float.Scale` and `ErrorFree`), and `log1p` from core.
 
@@ -161,7 +161,7 @@ it uses (`ldexp`, `exponent?`, `mulErr`, `twoSum`). The other functions are not 
 
 - The cell imports these Batteries modules: `Batteries.Data.Float.Basic` (for `Float.pi`),
   `Batteries.Data.Float.Scale` (for `twoPow`, `exponent?` and `ldexp`, and through it `signBit`
-  and `copySign`), `Batteries.Data.Float.ErrorFree` (for `mulErr` and `twoSum`) and
+  and `copySign` until they come from core in Lean v4.39), `Batteries.Data.Float.ErrorFree` (for `mulErr` and `twoSum`) and
   `Batteries.Data.Float.Lemmas.Arithmetic`, which proves `neg_neg`, `neg_mul`, `mul_neg`,
   `neg_div`, `div_neg`, `mul_comm`, `add_comm` and `fma_comm` through the model.
 - `Lemmas.Basic` proves `ext`, the `simp` lemmas for the parts of `conj` and `-`, `conj_conj`,
