@@ -220,8 +220,4 @@ checks each `ComplexFloat32` function against the `ComplexFloat` one.
 This repository was created from the
 [Batteries cell template](https://github.com/leanprover-community/batteries-cell-template); see
 there for how the `main` and `nightly-testing` branches and the workflows keep the cell in step
-with Batteries. In short: the toolchain update workflows open pull requests that CI merges once
-they build, and never move the toolchain down; after each successful build, the CD Pipeline
-publishes the cell's public declarations to the `cell-info` branch for the
-[cell monitor](https://github.com/fgdorais/batteries-cell-monitor), which checks that the cells
-are up to date and can be imported together.
+with Batteries.
