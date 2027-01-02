@@ -2,9 +2,9 @@
  "schema": 1,
  "repo": "fgdorais/batteries-complex-float",
  "branch": "nightly-testing",
- "sha": "7e014ebaeb3c32bae6b8d53e3c5028e2735ca7a7",
- "run": "https://github.com/fgdorais/batteries-complex-float/actions/runs/53269172016",
- "time": "2027-01-02T07:59:20+00:00",
+ "sha": "b291d2da3058642ef6690210fa7b654063de54f0",
+ "run": "https://github.com/fgdorais/batteries-complex-float/actions/runs/53319314736",
+ "time": "2027-01-02T15:44:11+00:00",
  "toolchain": "leanprover/lean4:nightly-2027-01-01",
  "packages": [
   {
